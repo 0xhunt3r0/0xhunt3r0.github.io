@@ -74,8 +74,7 @@ theme_mode: # [light | dark]  — empty = follow system + toggle
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: # put a local path later e.g. /assets/img/avatar.jpg
-
+avatar: /assets/img/avatar.gif
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 social_preview_image:
 
